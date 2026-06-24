@@ -1,0 +1,55 @@
+/* --- Estilos Globales Personalizados --- */
+body {
+    background-color: #f4f7f6; /* Fondo suave para temáticas de salud/piel */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333333;
+}
+
+/* Fondo personalizado estilo 'Hero' para la sección Inicio */
+.hero-section {
+    background: linear-gradient(135deg, #e0f2f1 0%, #ffffff 100%);
+    border-bottom: 2px solid #b2dfdb;
+}
+
+/* Botón con el color temático de Dermopiel */
+.btn-custom {
+    background-color: #00bcd4;
+    color: white;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-custom:hover {
+    background-color: #0097a7;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Efecto visual en las tarjetas al pasar el cursor */
+.card-hover {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+/* Forzar tamaño idéntico en imágenes de tarjetas */
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* --- REQUISITO: Media Query para pantallas pequeñas (< 576px) --- */
+@media (max-width: 575.98px) {
+    .hero-section h1 {
+        font-size: 2.5rem; /* Reduce el tamaño del título principal en celulares */
+    }
+    .hero-section h2 {
+        font-size: 1.2rem !important;
+    }
+    body {
+        font-size: 14px; /* Texto ligeramente más pequeño para mejor lectura móvil */
+    }
+}

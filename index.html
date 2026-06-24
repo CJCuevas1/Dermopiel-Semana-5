@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dermopiel - Tratamientos de Piel</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">DERMOPIEL</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#quienes-somos">Quiénes Somos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#citas-seccion">Agendar Cita</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="inicio" class="hero-section text-center py-5">
+        <div class="container py-4">
+            <h1 class="display-3 fw-bold text-dark">DERMOPIEL</h1>
+            <h2 class="lead fs-3 text-secondary">Tratamientos de Piel y Cuidado Facial</h2>
+            <a href="#citas-seccion" class="btn btn-info text-white btn-lg mt-3 shadow">Agendar Cita de Valoración</a>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <div class="row g-4">
+            
+            <div class="col-lg-8">
+                
+                <section id="quienes-somos" class="mb-5 p-4 bg-white rounded shadow-sm border-start border-4 border-info">
+                    <h2 class="h3 text-dark mb-3">¿Qué es Dermopiel?</h2>
+                    <p class="fs-5 text-muted">
+                        Dermopiel es un proyecto dedicado al cuidado de la piel, treatments faciales,
+                        limpieza profunda y recomendaciones dermatológicas para una piel saludable.
+                    </p>
+                </section>
+
+                <section id="servicios" class="mb-5">
+                    <h2 class="h3 text-dark mb-4">Tratamientos principales</h2>
+                    
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="card h-100 shadow-sm border-0 card-hover">
+                                <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881" class="card-img-top img-fluid" alt="cuidado facial">
+                                <div class="card-body">
+                                    <h5 class="card-title fw-bold text-info">Limpieza Facial Profunda</h5>
+                                    <p class="card-text text-muted">Elimina impurezas, células muertas y renueva por completo la salud de tu rostro.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="card h-100 shadow-sm border-0 card-hover">
+                                <img src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273" class="card-img-top img-fluid" alt="tratamiento de piel">
+                                <div class="card-body">
+                                    <h5 class="card-title fw-bold text-info">Hidratación de la Piel</h5>
+                                    <p class="card-text text-muted">Devuelve el brillo natural y la elasticidad a tu rostro mediante nutrición profunda.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="card h-100 shadow-sm border-0 card-hover">
+                                <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03" class="card-img-top img-fluid" alt="dermatologia">
+                                <div class="card-body">
+                                    <h5 class="card-title fw-bold text-info">Tratamientos Anti-Acné</h5>
+                                    <p class="card-text text-muted">Protocolos especializados para controlar imperfecciones y regular el exceso de grasa.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="card h-100 shadow-sm border-0 card-hover">
+                                <div class="bg-info text-white text-center d-flex align-items-center justify-content-center" style="height: 200px;">
+                                    <span class="fs-4 fw-bold">Especialistas en Ti</span>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title fw-bold text-info">Rejuvenecimiento Facial</h5>
+                                    <p class="card-text text-muted">Técnicas avanzadas orientadas a mitigar líneas de expresión y mejorar la firmeza.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="citas-seccion" class="mb-5 p-4 bg-light rounded shadow-sm border">
+                    <h2 class="text-center text-primary mb-4">Agendar Cita de Valoración</h2>
+                    <div class="row">
+                        <div class="col-md-5 mb-4">
+                            <div class="card p-3 border-0 shadow-sm">
+                                <div id="alert-container"></div>
+                                <form id="registro-form">
+                                    <div class="mb-3">
+                                        <label for="nombre" class="form-label fw-bold">Nombre del Paciente</label>
+                                        <input type="text" id="nombre" class="form-control" placeholder="Ej. Carlos Jefferson">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="descripcion" class="form-label fw-bold">Síntomas o Motivo de Consulta</label>
+                                        <textarea id="descripcion" class="form-control" rows="3" placeholder="Ej. Manchas en la piel, acné..."></textarea>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="categoria" class="form-label fw-bold">Tratamiento de Interés</label>
+                                        <select id="categoria" class="form-select">
+                                            <option value="">Seleccione un tratamiento...</option>
+                                            <option value="Limpieza Facial">Limpieza Facial Profunda</option>
+                                            <option value="Tratamiento Acné">Control de Acné</option>
+                                            <option value="Rejuvenecimiento">Rejuvenecimiento</option>
+                                            <option value="Consulta General">Valoración General</option>
+                                        </select>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary w-100 fw-bold">Agendar Ahora</button>
+                                </form>
+                            </div>
+                        </div>
+                        <div class="col-md-7">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h4 class="text-secondary m-0">Próximas Citas por Confirmar</h4>
+                                <span class="badge bg-dark fs-6">Total: <span id="contador-total">0</span></span>
+                            </div>
+                            <div id="lista-elementos" class="row g-3"></div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="contacto" class="mb-5 p-4 bg-white rounded shadow-sm border">
+                    <h2 class="h3 text-dark mb-4">Formulario de Contacto</h2>
+                    <form>
+                        <div class="mb-3">
+                            <label for="nombre-contacto" class="form-label fw-bold">Nombre Completo</label>
+                            <input type="text" class="form-control" id="nombre-contacto" placeholder="Ingresa tu nombre" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="correo" class="form-label fw-bold">Correo Electrónico</label>
+                            <input type="email" class="form-control" id="correo" placeholder="nombre@correo.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="asunto" class="form-label fw-bold">Asunto</label>
+                            <input type="text" class="form-control" id="asunto" placeholder="Motivo de tu mensaje" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="mensaje" class="form-label fw-bold">Mensaje</label>
+                            <textarea class="form-control" id="mensaje" rows="4" placeholder="Escribe tu consulta aquí..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-dark w-100 py-2 shadow-sm">Enviar Mensaje</button>
+                    </form>
+                </section>
+
+            </div> 
+
+            <aside class="col-lg-4">
+                <div class="p-4 bg-white rounded shadow-sm border sticky-lg-top" style="top: 90px;">
+                    <h3 class="h4 text-dark mb-3">Video Recomendado</h3>
+                    <div class="ratio ratio-16x9 mb-4">
+                        <iframe src="https://www.youtube.com/embed/2z0J2J1ZQ7Q" title="Cuidado de la piel" allowfullscreen></iframe>
+                    </div>
+                    
+                    <hr>
+                    
+                    <h4 class="h5 text-dark mt-3 mb-3">Canales de Atención</h4>
+                    <div class="d-grid gap-2">
+                        <a href="mailto:info@dermopiel.com" class="btn btn-outline-secondary btn-sm text-start">📧 info@dermopiel.com</a>
+                        <a href="#" class="btn btn-outline-primary btn-sm text-start">📘 Síguenos en Facebook</a>
+                        <a href="#" class="btn btn-outline-danger btn-sm text-start">📸 Síguenos en Instagram</a>
+                    </div>
+                </div>
+            </aside>
+
+        </div> 
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-1">Proyecto Dermopiel - Desarrollo Web Semana 4</p>
+            <p class="mb-0 text-muted">Autor: <strong>Carlos Jefferson Cueva Sánchez</strong></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>
